@@ -3,7 +3,7 @@
 Halaman Landing pages untuk BelajarPas, kuis singkat gaya belajar (visual, auditori, kinestetik) untuk pelajar dan mahasiswa. Tujuannya, pengunjung menekan tombol "Mulai Kuis" dan masuk ke aplikasi kuis.
 Dibuat sebagai tugas praktik dalam proses seleksi web developer. BelajarPas adalah produk fiktif.
 
-Demo:
+Demo: https://yugoalfrzi.github.io/landing-pages-BelajarPas/
 Aplikasi kuis: https://yugoalfrzi.github.io/belajarPas---Kuis/
 
 ## Isi halaman
